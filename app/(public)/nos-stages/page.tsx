@@ -288,6 +288,12 @@ export default function NosStagesPage() {
             <MinPriceDisplay type="STAGE" subType="CROSS" />
           </div>
           <div className="flex flex-col md:flex-row gap-4 mt-4">
+            <Link href="/nos-stages/cross" className="inline-block">
+              <Button variant="default" size={"lg"} className="gap-2">
+                <ChevronRightIcon size={16} />
+                Plus d&apos;informations
+              </Button>
+            </Link>
             <ReserveButton
               type="stage"
               stageType="CROSS"
@@ -342,6 +348,12 @@ export default function NosStagesPage() {
             <MinPriceDisplay type="STAGE" subType="RANDOVOL" />
           </div>
           <div className="flex flex-col md:flex-row gap-4 mt-4">
+            <Link href="/nos-stages/randovol" className="inline-block">
+              <Button variant="default" size={"lg"} className="gap-2">
+                <ChevronRightIcon size={16} />
+                Plus d&apos;informations
+              </Button>
+            </Link>
             <ReserveButton
               type="stage"
               stageType="RANDOVOL"
